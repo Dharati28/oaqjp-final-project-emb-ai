@@ -1,0 +1,22 @@
+Task 7 - Error Handling in Emotion Detection Function
+
+File modified:
+EmotionDetection/emotion_detection.py
+
+Changes:
+Added handling for HTTP status code 400.
+
+When the API returns status code 400, the function returns:
+
+{
+    'anger': None,
+    'disgust': None,
+    'fear': None,
+    'joy': None,
+    'sadness': None,
+    'dominant_emotion': None
+}
+
+For successful status code 200, the function extracts the emotion scores and identifies the dominant emotion.
+
+For other response status codes, the function returns None.
